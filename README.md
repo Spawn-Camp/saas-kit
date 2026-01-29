@@ -4,22 +4,25 @@ Open-source infrastructure toolkit for building SaaS applications. Battle-tested
 
 ## Packages
 
-| Package | Description | npm |
-|---------|-------------|-----|
-| [@saas-kit/auth](./packages/auth) | JWT authentication, password hashing, Express middleware, React auth store | [![npm](https://img.shields.io/npm/v/@saas-kit/auth)](https://www.npmjs.com/package/@saas-kit/auth) |
-| [@saas-kit/database](./packages/database) | PostgreSQL client pooling, migrations, repositories | [![npm](https://img.shields.io/npm/v/@saas-kit/database)](https://www.npmjs.com/package/@saas-kit/database) |
-| [@saas-kit/email](./packages/email) | Email templates, Resend integration, webhook handling | [![npm](https://img.shields.io/npm/v/@saas-kit/email)](https://www.npmjs.com/package/@saas-kit/email) |
-| [@saas-kit/jobs](./packages/jobs) | Cron scheduler with locks, tier-based SaaS polling | [![npm](https://img.shields.io/npm/v/@saas-kit/jobs)](https://www.npmjs.com/package/@saas-kit/jobs) |
-| [@saas-kit/blog](./packages/blog) | Static blog system with admin editor | [![npm](https://img.shields.io/npm/v/@saas-kit/blog)](https://www.npmjs.com/package/@saas-kit/blog) |
-| [@saas-kit/admin](./packages/admin) | Admin dashboard framework with audit logging | [![npm](https://img.shields.io/npm/v/@saas-kit/admin)](https://www.npmjs.com/package/@saas-kit/admin) |
-| [@saas-kit/updates](./packages/updates) | Changelog and banners with targeting rules | [![npm](https://img.shields.io/npm/v/@saas-kit/updates)](https://www.npmjs.com/package/@saas-kit/updates) |
-| [@saas-kit/docs](./packages/docs) | Filesystem-based documentation editor | [![npm](https://img.shields.io/npm/v/@saas-kit/docs)](https://www.npmjs.com/package/@saas-kit/docs) |
+| Package | Description |
+|---------|-------------|
+| [@saas-kit/auth](./packages/auth) | JWT authentication, password hashing, Express middleware, React auth store |
+| [@saas-kit/database](./packages/database) | PostgreSQL client pooling, migrations, repositories |
+| [@saas-kit/email](./packages/email) | Email templates, Resend integration, webhook handling |
+| [@saas-kit/jobs](./packages/jobs) | Cron scheduler with locks, tier-based SaaS polling |
+| [@saas-kit/blog](./packages/blog) | Static blog system with admin editor |
+| [@saas-kit/admin](./packages/admin) | Admin dashboard framework with audit logging |
+| [@saas-kit/updates](./packages/updates) | Changelog and banners with targeting rules |
+| [@saas-kit/docs](./packages/docs) | Filesystem-based documentation editor |
 
 ## Quick Start
 
 ```bash
-# Install individual packages
-npm install @saas-kit/auth @saas-kit/email @saas-kit/jobs
+# Clone and use packages directly
+git clone https://github.com/Spawn-Camp/saas-kit.git
+
+# Or install from GitHub
+npm install github:Spawn-Camp/saas-kit/packages/auth
 ```
 
 ## Package Highlights
