@@ -1,6 +1,6 @@
 # SaaS Kit
 
-Open-source infrastructure toolkit for building SaaS applications. Battle-tested packages extracted from production apps.
+Open-source infrastructure toolkit for building SaaS applications. Battle-tested packages extracted from [Chatter](https://chatter.plus) - a feedback aggregation platform serving real users in production.
 
 ## Packages
 
@@ -147,6 +147,10 @@ npm run build:auth
 ## Contributing
 
 Contributions welcome! Please read our [Contributing Guide](./CONTRIBUTING.md) first.
+
+## Used In Production
+
+- [Chatter](https://chatter.plus) - Feedback aggregation platform for product teams
 
 ## License
 
