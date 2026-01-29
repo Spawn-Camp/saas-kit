@@ -155,6 +155,10 @@ Contributions welcome! Please read our [Contributing Guide](./CONTRIBUTING.md) f
 
 - [Chatter](https://chatter.plus) - Feedback aggregation platform for product teams
 
+## Also From SpawnCamp
+
+- [Checkship](https://checkship.dev) - Security and stability checker for vibe-coded apps. Catch vulnerabilities, bad patterns, and production risks before they ship.
+
 ## License
 
 MIT © [SpawnCamp](https://spawncamp.dev)
