@@ -1,0 +1,43 @@
+{
+  "name": "@saas-kit/jobs",
+  "version": "0.1.0",
+  "description": "Background job scheduler with cron, in-memory locks, and tier-based execution",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/node-cron": "^3.0.11",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "jobs",
+    "scheduler",
+    "cron",
+    "background",
+    "saas",
+    "tier-based"
+  ],
+  "author": "SpawnCamp",
+  "license": "MIT"
+}

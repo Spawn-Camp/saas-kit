@@ -1,0 +1,43 @@
+{
+  "name": "saas-kit",
+  "version": "0.1.0",
+  "description": "Open-source SaaS infrastructure toolkit",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "build:auth": "npm run build -w @saas-kit/auth",
+    "build:database": "npm run build -w @saas-kit/database",
+    "build:blog": "npm run build -w @saas-kit/blog",
+    "build:admin": "npm run build -w @saas-kit/admin",
+    "build:email": "npm run build -w @saas-kit/email",
+    "build:jobs": "npm run build -w @saas-kit/jobs",
+    "build:updates": "npm run build -w @saas-kit/updates",
+    "build:docs": "npm run build -w @saas-kit/docs",
+    "clean": "npm run clean --workspaces --if-present",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint packages --ext .ts,.tsx"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spawncamp/saas-kit.git"
+  },
+  "keywords": [
+    "saas",
+    "toolkit",
+    "infrastructure",
+    "auth",
+    "email",
+    "jobs",
+    "blog",
+    "admin",
+    "typescript"
+  ],
+  "author": "SpawnCamp",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

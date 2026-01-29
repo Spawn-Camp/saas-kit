@@ -1,0 +1,46 @@
+{
+  "name": "@saas-kit/email",
+  "version": "0.1.0",
+  "description": "Email utilities with Resend integration, template rendering, and dark theme HTML builder",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "resend": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "resend": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "email",
+    "resend",
+    "templates",
+    "dark-theme",
+    "saas"
+  ],
+  "author": "SpawnCamp",
+  "license": "MIT"
+}
